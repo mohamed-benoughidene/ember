@@ -7,8 +7,7 @@ If you discover a security vulnerability in Ember, please report it privately. D
 Prefer the fastest private channel first:
 
 - **GitHub:** open a private vulnerability report from the repository's **Security** tab.
-- **Email:** alternatively write to:
-**mohamedbenoughidene@gmail.com**
+- **Email:** alternatively write to: https://x.com/heyitsmo_1
 
 Please include:
 - The Ember version you are running (`pip show ember`, or the `__version__` line in `ember/__init__.py`; the version matters because schema floors and behavior differ between versions).
